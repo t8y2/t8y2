@@ -7,6 +7,8 @@
 [![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=000000)](https://t8y2.com/sponsors/)
 [![小红书](https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%B8%BB%E9%A1%B5-FF2442?style=flat-square)](https://www.xiaohongshu.com/user/profile/698eefb8000000002102eccf)
 
+<a href="https://trendshift.io/developers/12903?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-12903" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/12903" alt="t8y2 | Trendshift" width="250" height="55" /></a>
+
 总角之年，初触代码，不过稚子嬉戏耳。不意廿载倏忽，竟以此为业。其间由前端而后端，由桌面而数据，所学愈广，所未知者亦愈多。然探索之心，未尝稍减。
 
 能亲操键，亦善假 AI 之力。或 Rust，或 Go，或 TypeScript，前后端皆涉，桌面应用亦多。
