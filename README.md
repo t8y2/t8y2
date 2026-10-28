@@ -16,7 +16,7 @@
 
 性 INTJ，讷言敏行。不尚空谈，不好著文，但以代码见真章。每有所思，辄夜半起而操键，不知东方之既白。
 
-躬耕开源，[DBX](https://github.com/t8y2/dbx)、[UniHub](https://github.com/t8y2/unihub)、[PolarisDesk](https://github.com/t8y2/PolarisDesk) 皆心血之作。
+躬耕开源，[DBX](https://github.com/t8y2/dbx)、[Motty](https://github.com/t8y2/motty)、[Viva](https://github.com/vivaui/viva)、[UniHub](https://github.com/t8y2/unihub)、[PolarisDesk](https://github.com/t8y2/PolarisDesk) 皆心血之作。
 每成一器，必倾力而为。从无到有，其间自有乐趣；倘有用户称善，则足矣。
 
 造物而已，尽心而已。
@@ -25,7 +25,9 @@
 
 ### 🚧 Building
 
-- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 90+ 数据库，桌面端 / CLI / Docker / 内置 AI
+- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 100+ 数据库，桌面端 / CLI / Docker / 内置 AI
+- **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — 原生桌面 SSH 工作台，终端 / SFTP / 端口转发 / VNC-RDP / AI 助手同处一窗，Go + Viva，无 WebView
+- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — Go 优先的 GPU 原生桌面框架，直连 Metal / Direct3D / Vulkan，无 WebView、无内置运行时
 - **[UniHub](https://github.com/t8y2/unihub)** <a href="https://github.com/t8y2/unihub"><img src="https://img.shields.io/github/stars/t8y2/unihub?style=social" alt="GitHub stars" height="16"></a> — 现代化跨平台工具集，支持强大的插件系统
 - **[PolarisDesk](https://github.com/t8y2/PolarisDesk)** <a href="https://github.com/t8y2/PolarisDesk"><img src="https://img.shields.io/github/stars/t8y2/PolarisDesk?style=social" alt="GitHub stars" height="16"></a> — AI 驱动的桌面助手，支持多模型服务商
 
