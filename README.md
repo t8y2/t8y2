@@ -2,7 +2,7 @@
 
 [![Email](https://img.shields.io/badge/1156263951%40qq.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:1156263951@qq.com)
 ![WeChat](https://img.shields.io/badge/VX-t8y2dev-07C160?style=flat-square&logo=wechat&logoColor=white)
-[![X](https://img.shields.io/badge/X-t8y2dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/t8y2_dev)
+[![X](https://img.shields.io/badge/X-t8y2_dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/t8y2_dev)
 ![Views](https://komarev.com/ghpvc/?username=t8y2&label=views&color=0e75b6&style=flat-square)
 ![GitHub Followers](https://img.shields.io/github/followers/t8y2?color=ff69b4&style=flat-square)
 [![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=000000)](https://t8y2.com/sponsors/)
